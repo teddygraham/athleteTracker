@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toroidal World - 2D Proof of Concept</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: monospace;
+        }
+        
+        #gameCanvas {
+            border: 2px solid #333;
+        }
+        
+        #debug {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: #0f0;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 10px;
+            font-size: 14px;
+            border: 1px solid #0f0;
+        }
+    </style>
+</head>
+<body>
+    <canvas id="gameCanvas"></canvas>
+    <div id="debug">
+        <div>FPS: <span id="fps">0</span></div>
+        <div>Position: (<span id="posX">0</span>, <span id="posY">0</span>)</div>
+        <div>World Coords: (<span id="worldX">0</span>, <span id="worldY">0</span>)</div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
